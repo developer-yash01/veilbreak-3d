@@ -2,6 +2,30 @@
 
 Deterministic 60 Hz 3D fighting game built with Three.js, Vite, and ES modules.
 
+## ▶ Play Now
+
+**Live demo:** https://developer-yash01.github.io/veilbreak-3d/
+
+**Source code:** https://github.com/developer-yash01/veilbreak-3d
+
+Open the live link in a desktop browser (Chrome or Edge recommended). No install needed.
+
+## Team
+
+**Team Name:** TEAM AKATSUKI
+
+**Team Members:**
+- YASH RAJ
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the `localhost` link shown in the terminal. Run the simulation smoke test with `npm test`.
+
 ## Special Mechanism: The Domino Protocol (Path A)
 
 ### Overview — Fault Line Cascade
